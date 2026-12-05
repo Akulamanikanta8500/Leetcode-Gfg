@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0371-sum-of-two-integers) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0704-binary-search) |
 ## Binary Search
@@ -77,4 +79,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0316-remove-duplicate-letters) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
