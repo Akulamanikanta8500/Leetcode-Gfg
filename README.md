@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0704-binary-search](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0147-insertion-sort-list) |
 | [2785-sort-vowels-in-a-string](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2785-sort-vowels-in-a-string) |
 ## Database
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0151-reverse-words-in-a-string) |
 | [0415-add-strings](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0415-add-strings) |
 | [0680-valid-palindrome-ii](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0680-valid-palindrome-ii) |
@@ -54,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0680-valid-palindrome-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
