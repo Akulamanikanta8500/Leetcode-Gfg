@@ -5,21 +5,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0415-add-strings) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0371-sum-of-two-integers) |
 ## Array
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
+| [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0704-binary-search) |
 ## Linked List
 |  |
@@ -30,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0147-insertion-sort-list) |
+| [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [2785-sort-vowels-in-a-string](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2785-sort-vowels-in-a-string) |
 ## Database
 |  |
@@ -61,4 +66,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
+| [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
