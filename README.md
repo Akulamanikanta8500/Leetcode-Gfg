@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0704-binary-search) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0151-reverse-words-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0680-valid-palindrome-ii) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## String
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0316-remove-duplicate-letters) |
 | [0415-add-strings](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0415-add-strings) |
 | [0680-valid-palindrome-ii](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0680-valid-palindrome-ii) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2785-sort-vowels-in-a-string](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2785-sort-vowels-in-a-string) |
 ## Simulation
 |  |
