@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0704-binary-search) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0414-third-maximum-number) |
 | [2785-sort-vowels-in-a-string](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/2785-sort-vowels-in-a-string) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/0268-missing-number) |
 | [3663-find-the-least-frequent-digit](https://github.com/Akulamanikanta8500/Leetcode-Gfg/tree/master/3663-find-the-least-frequent-digit) |
 ## Stack
